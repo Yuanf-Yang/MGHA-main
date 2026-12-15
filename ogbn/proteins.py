@@ -1,15 +1,5 @@
 """
 Faithful MGHA adaptation for ogbn-proteins.
-
-IMPORTANT: Distances use original-graph multi-source BFS, NOT quotient-graph
-distances. For every node i and community C:
-  shortest_original_graph_distance(i, C), truncated at max_dist;
-  max_dist + 1 only if genuinely unreachable.
-This implements the PDF Eq. (4), including the disconnected case.
-
-Level 0 applies METIS to the original graph; each higher level applies METIS
-to the PREVIOUS quotient graph and maps communities back to original nodes.
-Exact distance for EVERY level is still computed on the ORIGINAL graph.
 """
 
 import argparse
