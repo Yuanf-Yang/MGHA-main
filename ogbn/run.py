@@ -3,18 +3,6 @@ Single-file ogbn-arxiv experiment for the supplied multi-level model.
 
 Dependencies (install in your existing PyTorch/PyG environment):
     pip install ogb einops scipy pymetis tqdm
-
-Examples
---------
-Sanity run:
-    python run_ogbn_arxiv.py --runs 1 --epochs 100 --eval_every 10 --display_step 50
-
-Formal run:
-    python run_ogbn_arxiv.py --runs 5 --epochs 1000 --eval_every 10 --display_step 50
-
-Only build/rebuild hierarchy:
-    python run_ogbn_arxiv.py --prepare_only
-    python run_ogbn_arxiv.py --rebuild_hierarchy --prepare_only
 """
 
 import argparse
