@@ -1,3 +1,4 @@
+For the first six datasets, open the main/ folder and run the following command:
 python main_ml_dhd.py --method ml_hd --dataset cora  --seed 123 \
                       --rand_split_class --valid_num 500 --test_num 1000 --hidden_channels 128 --num_layers 1 --num_heads 4 \
                       --attn_dropout 0.8 --ff_dropout 0.8 --num_centroids 64 --num_centroids_list 32 8 --use_dynamic_gate  --gnum_layers 2 \
@@ -27,6 +28,11 @@ python main_ml_dhd.py --method ml_hd --dataset chameleon --seed 42 \
                       --valid_num 500 --test_num 500 --hidden_channels 128 --num_layers 3 --num_heads 1 \
                       --attn_dropout 0.4 --ff_dropout 0.4 --num_centroids 64 --num_centroids_list 32 10  --use_dynamic_gate --gnum_layers 2 \
                       --lr 0.01 --weight_decay 0.001 --dropout 0.4 --ghidden_channels 128 
+
+
+For the ogbn datasets, open the ogbn/ folder.
+
+
 
 
 
