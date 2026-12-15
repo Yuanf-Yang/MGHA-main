@@ -1,15 +1,5 @@
 """
 MGHA for ogbn-proteins.
-
-Paper correspondence:
-  Eq. (5)        Mean-pooled community prototypes
-  Eq. (7)-(11)   Node-to-community attention + log-size + distance bias
-  Eq. (13)-(16)  Node-conditioned, level-specific hierarchical gating
-  Eq. (17)-(21)  Residual attention, FFN and optional additive GCN branch
-  Eq. (22)       Multi-label classification logits
-
-Preprocessing computes EXACT original-graph node-to-community distances (Eq. 4),
-stored as CPU uint8; only the current attention chunk moves to the GPU.
 """
 
 import math
